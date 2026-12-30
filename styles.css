@@ -14,8 +14,11 @@ body{
   padding-right:10px;
   padding-top:30px;
   padding-bottom:30px;
+  
   transition: background-color 1s, transform 0.2s ease-in-out;
 }
+
+
 
 #color-around{
   background-color:blue;
@@ -59,6 +62,25 @@ cursor:pointer;
 
 
 
+
+
+.odd:hover{
+  transform:skewX(5deg);
+}
+
+
+.middle{
+  transition:transform 0.3s ease-in-out;
+}
+
+.middle:hover{
+  transform:scale(1.01);
+}
+
+.even:hover:not(#content){
+  transform: skewX(-5deg);
+}
+
 #music{
 background-color:white;
 padding:15px 30px;
@@ -73,12 +95,13 @@ display:inline-block;
 
 #content{
   border:1px solid black;
-  padding:0px 15.10px;
+  padding:0px 15px;
   margin-left:-30px;
+  
   display:none;
   position:absolute;
-  min-width:20px;
-  z-index:1;
+  min-width:92px;
+  z-index:0;
   background-color:white;
    opacity: 0;
     transform: translateY(-10px);
@@ -112,8 +135,13 @@ padding:15px 30px;
 margin:0;
 border:1px solid black;
 cursor:pointer;
+transition:transform 0.3s ease;
 }
 
+
+#start:hover{
+transform: scale(1.01);
+}
 
 a:link{
 text-decoration:none;
